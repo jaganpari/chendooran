@@ -33,7 +33,7 @@ jobs:
         run: npm ci
 
       - name: Build Angular application
-        run: npm run build -- --base-href /chendooran/
+        run: npm run build -- --base-href /
 
       - name: Upload build artifact
         uses: actions/upload-pages-artifact@v3
