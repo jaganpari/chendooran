@@ -31,8 +31,8 @@ export class App {
       description: 'False ceiling and light partitions installation.'
     },
     {
-      icon: '🪵',
-      title: 'Carpentry & Wood Flooring',
+      icon: '🪑',
+      title: 'Wood Flooring',
       description: 'Carpentry and wood flooring works.'
     },
     {
@@ -64,6 +64,31 @@ export class App {
       icon: '❄️',
       title: 'Air Conditioning & Ventilation',
       description: 'Air-conditioning, ventilation and air filtration systems installation and maintenance.'
+    },
+    {
+      icon: '🪑',
+      title: 'Marble Fixing & Polishing',
+      description: 'Professional marble installation, fixing, polishing, grinding and restoration services.'
+    },
+    {
+      icon: '🏗️',
+      title: 'Rebar Fixing',
+      description: 'Reinforcement steel bar cutting, bending, tying and installation for concrete structures.'
+    },
+    {
+      icon: '🧱',
+      title: 'Block Work',
+      description: 'Professional blockwork services, including concrete block laying, wall construction and partition installation.'
+    },
+    {
+      icon: '🎨',
+      title: 'Painting Works',
+      description: 'Professional interior and exterior painting, wall coating, surface preparation and decorative finishing services.'
+    },
+    {
+      icon: '🪑',
+      title: 'Carpentry finishing and shuttering',
+      description: 'Carpentry and wood flooring works.'
     }
   ];
 
@@ -97,6 +122,51 @@ export class App {
       title: 'Building Maintenance',
       category: 'Building Cleaning Services',
       image: 'projects/cleaning.jpg'
+    },
+    {
+      title: 'Marble Fixing',
+      category: 'Marble Fixing',
+      image: 'projects/marble-fix.jpeg'
+    },
+    {
+      title: 'Marble Polishing',
+      category: 'Marble Polishing',
+      image: 'projects/marble-polish.jpeg'
+    },
+    {
+      title: 'Rebar Fixing',
+      category: 'Rebar Fixing',
+      image: 'projects/rebar.jpeg'
+    },
+    {
+      title: 'Block Works',
+      category: 'Block Works',
+      image: 'projects/block.jpeg'
+    },
+    {
+      title: 'Plaster Works',
+      category: 'Plaster Works',
+      image: 'projects/plaster.jpeg'
+    },
+    {
+      title: 'Carpentry Shuttering Works',
+      category: 'Carpentry Shuttering Works',
+      image: 'projects/carpentry-shuttering.jpeg'
+    },
+    {
+      title: 'Carpentry Finishing Works',
+      category: 'Carpentry Finishing Works',
+      image: 'projects/carpentry-finishing.jpeg'
+    },
+    {
+      title: 'Painting Works',
+      category: 'Painting Works',
+      image: 'projects/paint.jpeg'
+    },
+    {
+      title: 'Painting Works',
+      category: 'Painting Works',
+      image: 'projects/paint2.jpeg'
     }
   ];
 
