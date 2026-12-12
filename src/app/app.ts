@@ -167,6 +167,16 @@ export class App {
       title: 'Painting Works',
       category: 'Painting Works',
       image: 'projects/paint2.jpeg'
+    },
+    {
+      title: 'Rebar Fixing',
+      category: 'Rebar Fixing',
+      image: 'projects/rebar-works1.jpeg'
+    },
+    {
+      title: 'Rebar Fixing',
+      category: 'Rebar Fixing',
+      image: 'projects/rebar-works2.jpeg'
     }
   ];
 
